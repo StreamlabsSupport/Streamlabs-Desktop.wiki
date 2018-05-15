@@ -1,5 +1,3 @@
-# Getting started with Streamlabs OBS
-
 ## Preparation
 
 Streamlabs OBS requires some additional files to be installed on your system before using the software else it might run into issues. Please download and run **both** of these Microsoft Visual C++ 2017 redistributables.
