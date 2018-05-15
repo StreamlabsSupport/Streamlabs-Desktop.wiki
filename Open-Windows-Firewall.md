@@ -14,12 +14,12 @@ You might want properly setup your Windows Firewall to allow widgets and/or Stre
     - **OBS Studio**; obs64 or obs32.
 
 5. Check both the `Private` and `Public` checkbox and press OK.
-    - If you are unable to, click on Change Settings first.
+    - If you are unable to, click on `Change Settings first`.
 
 If the used streaming software does not appear in the list then you'll have the manually add the application to the Allowed apps and features list by following the next extra steps.
 
 1. Click on `Allow another app...`
-    - If it is grayed out, click on Change Settings first.
+    - If it is grayed out, click on `Change Settings first`.
 
 2. Click on `Browse...` and navigate to the streaming software.
     - **Streamlabs OBS**; "C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe".
