@@ -1,5 +1,3 @@
-# Open the Windows Firewall
-
 You might want properly setup your Windows Firewall to allow widgets and/or Streamlabs Remote in Streamlabs OBS to access the internet to receive new data. Doing the following steps is going to allow Streamlabs OBS on both the 'private' and 'public' network, as depending what you selected the very first time your computer connected to the internet, could be the cause of the issue.
 
 1. Open the Control Panel.
