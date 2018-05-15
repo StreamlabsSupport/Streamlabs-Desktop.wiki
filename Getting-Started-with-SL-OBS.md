@@ -7,17 +7,19 @@ Streamlabs OBS requires some additional files to be installed on your system bef
 
 *Both the 32 bit and 64-bit versions should be installed, even if you have a 64-bit version of Windows.*
 
-## First Run
-
-Streamlabs OBS is able to transfer one `profile` and all `scene collections` from **OBS Studio** if the software detects this has been installed on your system. Once you have imported the selected profile and scene collections you need to make some slight changes to use the built-in widgets.
+## First Run (Clean)
 
 If you are new to Streaming, skipped the import, or have used another streaming software you are presented with a default empty scene collection. The first thing you need to do is to check the `Base (Canvas) Resolution` and `Output (Scaled) resolution` found in `⚙️Settings > Output` and set the Base to your native monitor resolution and the output to what you stream at. Doing so you can setup your scenes on the aspect ratio native to your monitor.
+
+## First Run (Import)
+
+Streamlabs OBS is able to transfer one `profile` and all `scene collections` from **OBS Studio** if the software detects this has been installed on your system. Once you have imported the selected profile and scene collections you need to make some slight changes to use the built-in widgets.
 
 ### Did Not Ask To Import
 
 If Streamlabs OBS did not ask you to import OBS Studio profile and scenes then it might not have been properly installed on your system. Close Streamlabs OBS and re-install, no need to uninstall, OBS Studio properly. After that open Streamlabs OBS again and head to `⚙️Settings > General` and select `Clear Cache and Restart` found in the General section. This will wipe all user data and start Streamlabs OBS clean again, like the initial run.
 
-## Adjusting for Streamlabs OBS
+### Adjusting for Streamlabs OBS
 
 After you have imported your scenes, there are a few things you can adjust to start using the integrated widgets. First and foremost would be the Stream Labels. In OBS Studio this would be `Text (GDI)` sources that point to a text file written by the `Stream Label Application` but this is not needed anymore with Streamlabs OBS!
 
