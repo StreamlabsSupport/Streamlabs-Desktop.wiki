@@ -5,8 +5,8 @@ To use Streamlabs OBS Remote you need to have a phone capable of running the lat
 Android version x or higher
 iOS version x or higher
 
-## ...
-
 ## Connect RC Over Local Network
+
+## Connect With No or Broken Camera
 
 ## Connect RC Over Internet
