@@ -2,14 +2,27 @@
 
 ## Preparation
 
+Streamlabs OBS requires some additional files to be installed on your system before using the software else it might run into issues. Please download and run **both** of these Microsoft Visual C++ 2017 redistributables.
+
+- [Visual C++ 2017 Redistributable [64bit]](https://aka.ms/vs/15/release/vc_redist.x64.exe)
+- [Visual C++ 2017 Redistributable [32bit]](https://aka.ms/vs/15/release/vc_redist.x86.exe)
+
+*Both the 32 bit and 64 bit versions should be installed, even if you have a 64 bit version of Windows.*
+
 ## First Run
 
-## Scene Collections
+Streamlabs OBS is able to transfer one `profile` and all `scene collections` from **OBS Studio** if the software detects this has been installed on your system. Once you have imported the selected profile and scene collections you need to make some slight changes to use the build-in widgets.
 
-## Creating Scenes
+### Did Not Ask To Import
 
-## Creating Sources
+If Streamlabs OBS did not ask you to import OBS Studio profile and scenes then it might not have been properly installed on your system. Close Streamlabs OBS and re-install, no need to uninstall, OBS Studio properly. After that open Streamlabs OBS again and head to ⚙️Settings and select `Clear Cache and Restart` found in the General section. This will wipe all user data and start Streamlabs OBS clean again, like the initial run.
 
-## Build in Widgets
+## Adjusting for Streamlabs OBS
 
-## First Live stream
+After you have imported your scenes, there are a few things you can adjust to start using the integrated widgets. First and foremost would be the Stream Labels. In OBS Studio this would be `Text (GDI)` sources that point to a text file written by the `Stream Label Application` but this is not needed anymore with Streamlabs OBS!
+
+Remove the old `Text (GDI)` sources and replace them with the new built-in `Stream Label` widget, found by clicking the ➕ above the sources. If you do not see any widgets, make sure you are logged into Streamlabs OBS.
+
+After you have done that, you can also replace the browser sources for the Streamlabs widgets with the build in widgets as well. Do keep in mind for the Alert Box, just like OBS Studio, that you place only one in a scene and manually copy and paste this as a reference into other scenes to avoid double sounding alerts.
+
+
