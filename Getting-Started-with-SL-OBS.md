@@ -27,7 +27,7 @@ Streamlabs OBS is able to transfer one `profile` and all `scene collections` fro
 
 ### Did Not Ask To Import
 
-If Streamlabs OBS did not ask you to import OBS Studio profile and scenes then it might not have been properly installed on your system. Close Streamlabs OBS and re-install, no need to uninstall, OBS Studio properly. After that open Streamlabs OBS again and head to `⚙️Settings > General` and select `Clear Cache and Restart` found in the General section. This will wipe all user data and start Streamlabs OBS clean again, like the initial run.
+If Streamlabs OBS did not ask you to import OBS Studio profile and scenes then it might not have been properly installed on your system. Close Streamlabs OBS and then re-install OBS Studio with the [latest installer](https://obsproject.com/download), no need to uninstall, properly. After that open Streamlabs OBS again and head to `⚙️Settings > General` and select `Clear Cache and Restart` found in the General section. This will wipe all user data and start Streamlabs OBS clean again, like the initial run.
 
 ### Adjusting for Streamlabs OBS
 
