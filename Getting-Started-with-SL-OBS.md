@@ -1,11 +1,21 @@
 ## Preparation
 
+### Install VC++ 2017
+
 Streamlabs OBS requires some additional files to be installed on your system before using the software else it might run into issues. Please download and run **both** of these Microsoft Visual C++ 2017 redistributables.
 
 - [Visual C++ 2017 Redistributable [64bit]](https://aka.ms/vs/15/release/vc_redist.x64.exe)
 - [Visual C++ 2017 Redistributable [32bit]](https://aka.ms/vs/15/release/vc_redist.x86.exe)
 
 *Both the 32 bit and 64-bit versions should be installed, even if you have a 64-bit version of Windows.*
+
+### Open Firewall
+
+It is important to open your firewall for Streamlabs OBS to properly connect to the internet and allow the various used widgets, like Alert Box, to get updated promptly. If you do not have any other firewall installed then you can follow [this article](https://github.com/StreamlabsSupport/Streamlabs-OBS/wiki/Open-Windows-Firewall) to open the Windows Firewall. And if you also have another installed firewall make sure you whitelist Streamlabs OBS for both 'public' and 'private' network.
+
+### Whitelist in Anti-Virus
+
+If you have an anti-virus software installed on your computer make sure to whitelist Streamlabs OBS (`C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe`) to prevent it from scanning this executable and child-processes. Perhaps you want to whitelist the whole folder containing the executable as well. By whitelisting you prevent your anti-virus from scanning each and every alert or widget update that happens which could cause displaying issues!
 
 ## First Run (Clean)
 
@@ -26,10 +36,3 @@ After you have imported your scenes, there are a few things you can adjust to st
 Remove the old `Text (GDI)` sources and replace them with the new built-in `Stream Label` widget, found by clicking the ➕ above the sources. If you do not see any widgets, make sure you are logged into Streamlabs OBS.
 
 After you have done that, you can also replace the browser sources for the Streamlabs widgets with the build in widgets as well. Do keep in mind for the Alert Box, just like OBS Studio, that you place only one in a scene and manually copy and paste this as a reference into other scenes to avoid double sounding alerts.
-
-## Open Firewall and Whitelist AV
-
-It is important to open your firewall for Streamlabs OBS to properly connect to the internet and allow the various used widgets, like Alert Box, to get updated promptly. If you do not have any other firewall installed then you can follow [this article](https://github.com/StreamlabsSupport/Streamlabs-OBS/wiki/Open-Windows-Firewall) to open the Windows Firewall. And if you also have another installed firewall make sure you whitelist Streamlabs OBS for both 'public' and 'private' network.
-
-If you have an anti virus software installed on your computer make sure to whitelist Streamlabs OBS (`C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe`) to prevent it from scanning this executable and child-processes. Perhaps you want to whitelist the whole folder containing the executable as well. By whitelisting you prevent your anti virus from scanning each and every alert or widget update that happens which could cause displaying issues!
-
