@@ -24,7 +24,7 @@ iOS version x or higher
 
 If your camera is freezing when you try to scan the QR code try enabling `Use pre-L Camera API` found under `Settings -> Broadcast` and try scanning the QR code again. If this still did not resolve the issue, try the connection method for a broken camera.
 
-## Connect With No or Broken Camera
+## Connect RC with No or Broken Camera
 
 If you have a mobile device with a broken or no camera and would like to use it for the Streamlabs OBS Remote Control you could try the following steps to connect the Streamlabs: Livestreaming app to Streamlabs OBS.
 
@@ -50,4 +50,9 @@ It is possible to connect the RC via internet but some advanced network knowledg
 2. Open and forward port `59650` in your router to the computer running Streamlabs OBS.
     - You can change the default 'external' port, but forward to `59650` internally.
 
-3. Open **Streamlabs: Livestreaming** app on your mobile device and head to `⚙️Settings -> SLOBS Remote Control`.
+3. Open **Streamlabs: Livestreaming** app on your mobile device.
+
+4. Head to `⚙️Settings -> SLOBS Remote Control`.
+
+5. Change the IP to your `Public IP address` or `Dynamic IP address (no-ip.com)`
+    - To get your public address you can check out [whatismyip.com](https://www.whatismyip.com/)
