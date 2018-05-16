@@ -54,5 +54,5 @@ It is possible to connect the RC via internet but some advanced network knowledg
 
 4. Head to `⚙️Settings -> SLOBS Remote Control`.
 
-5. Change the IP to your `Public IP address` or `Dynamic IP address (no-ip.com)`
-    - To get your public address you can check out [whatismyip.com](https://www.whatismyip.com/)
+5. Change the IP to your `Public IP address` or `address (no-ip.com)`.
+    - To get your public address you can check out [whatismyip.com](https://www.whatismyip.com/).
