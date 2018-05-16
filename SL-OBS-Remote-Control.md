@@ -26,6 +26,8 @@ If your camera is freezing when you try to scan the QR code try enabling `Use pr
 
 ## Connect RC with No or Broken Camera
 
+> This solution might also work if you are able to run the Streamlabs: Livestreaming app on an unsupported device where it notifies you about that the QR scanner is not available yet, like the Kindle Fire 5th Gen.
+
 If you have a mobile device with a broken or no camera and would like to use it for the Streamlabs OBS Remote Control you could try the following steps to connect the Streamlabs: Livestreaming app to Streamlabs OBS.
 
 1. Follow Step 1 to 5 of [Connect RC Over Local Network](#connect-rc-over-local-network)
