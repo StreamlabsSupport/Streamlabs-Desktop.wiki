@@ -43,7 +43,7 @@ If you have a mobile device with a broken or no camera and would like to use it 
 
 ## Connect RC Over Internet
 
-It is possible to connect the RC via internet but some advanced network knowledge might be required. Also, do keep in mind that if your home internet is on a dynamic IP address from your ISP that this IP can change and that you need to adjust this accordingly if changed. You can also use something like [No-IP.com](https://www.noip.com/).
+It is possible to connect the RC via internet but some advanced network knowledge might be required. Also, do keep in mind that if your home internet is on a dynamic IP address from your ISP that this IP can change and that you need to adjust this accordingly if changed. You can also use something like [noip.com](https://www.noip.com/).
 
 1. Make sure that RC is connected via Local Network first.
 
@@ -54,5 +54,8 @@ It is possible to connect the RC via internet but some advanced network knowledg
 
 4. Head to `⚙️Settings -> SLOBS Remote Control`.
 
-5. Change the IP to your `Public IP address` or `address (no-ip.com)`.
+5. Change the IP to your `Public IP address` or `address (noip.com)`.
     - To get your public address you can check out [whatismyip.com](https://www.whatismyip.com/).
+    - If you used another port to forward replace the default port.
+
+6. Press `OK` and head back to `Remote Control`.
