@@ -2,14 +2,14 @@
 
 ### Install VC++ 2017
 
-Streamlabs OBS requires some additional files to be installed on your system before using the software else it might run into issues. Please download and run **both** of these Microsoft Visual C++ 2017 redistributables and reboot your computer afterwards.
+Streamlabs OBS requires some additional files to be installed on your system before using the software else it might run into issues. Please download and run **both** of these Microsoft Visual C++ 2017 redistributables and reboot your computer afterward.
 
 - [Visual C++ 2017 Redistributable [64bit]](https://aka.ms/vs/15/release/vc_redist.x64.exe)
 - [Visual C++ 2017 Redistributable [32bit]](https://aka.ms/vs/15/release/vc_redist.x86.exe)
 
 *Both the 32 bit and 64-bit versions should be installed, even if you have a 64-bit version of Windows.*
 
-## Updated Drivers and Software
+### Updated Drivers and Software
 
 Make sure that your drivers, especially your video graphic card drivers, and Windows are fully up to date. If you did update any drivers or software, make sure that you have rebooted your computer before continuing.
 
