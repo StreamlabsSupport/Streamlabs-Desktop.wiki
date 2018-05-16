@@ -2,7 +2,7 @@
 
 > At the moment, only the Andoid version of the livestream app has Remote Control built-in. Apple iOS devices will follow soon!
 
-To use Streamlabs OBS Remote you need to have a phone capable of running the latest version of `Streamlabs: Livestreaming` app. [Android Google PlayStore](https://play.google.com/store/apps/details?id=com.streamlabs) or [Apple AppStore](https://itunes.apple.com/us/app/streamlabs-livestreaming/id1294578643?mt=8)
+To use Streamlabs OBS Remote you need to have a phone capable of running the latest version of `Streamlabs: Livestreaming` app. [Android Google PlayStore](https://play.google.com/store/apps/details?id=com.streamlabs) or [Apple AppStore](https://itunes.apple.com/us/app/streamlabs-livestreaming/id1294578643?mt=8).
 
 - **Android** version 4.3 or higher.
 - **iOS** version 10 or higher.
