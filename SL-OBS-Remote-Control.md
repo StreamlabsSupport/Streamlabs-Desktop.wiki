@@ -28,24 +28,17 @@ If your camera is freezing when you try to scan the QR code try enabling `Use pr
 
 If you have a mobile device with a broken or no camera and would like to use it for the Streamlabs OBS Remote Control you could try the following steps to connect the Streamlabs: Livestreaming app to Streamlabs OBS.
 
-1. Have **Streamlabs: Livestreaming** app on your phone up-to-date.
+1. Follow Step 1 to 5 of [Connect RC Over Local Network](#Connect-RC-Over-Local-Network)
 
-2. Connect your mobile device to the same local network Streamlabs OBS is on.
-
-3. Allow Streamlabs OBS through the firewall.
-    - See [this article](https://github.com/StreamlabsSupport/Streamlabs-OBS/wiki/Open-Windows-Firewall).
-
-4. Open Streamlabs OBS `Settings > Remote Control` and click to show the QR code.
-
-5. Take a snapshot of the QR code and save this locally on your computer.
+2. Take a snapshot of the QR code and save this locally on your computer.
     - You can use `win-key`+`shift`+`s` to take a snip of a region.
     - Windows 10 has build in `Snipping Tool` to snip a region and save.
     - Other third party apps around can do the same.
 
-6. Decode the saved QR code with a decoder like [this website](https://zxing.org/w/decode.jspx).
+3. Decode the saved QR code with a decoder like [this website](https://zxing.org/w/decode.jspx).
 
-7. Copy the raw or parsed text and email the link to yourself.
+4. Copy the raw or parsed text and email the link to yourself.
 
-8. Open the email on your mobile device and open the emailed link with **Streamlabs: Livestreaming** application.
+5. Open the email on your mobile device and open the emailed link with **Streamlabs: Livestreaming** application.
 
 ## Connect RC Over Internet
