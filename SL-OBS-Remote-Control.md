@@ -12,18 +12,22 @@ To use Streamlabs OBS Remote you need to have a phone capable of running the lat
 2. Connect your mobile device to the **same** local network Streamlabs OBS is on.
     - Not on a guest-wifi or 'isolated AP'-wifi
 
-3. Allow Streamlabs OBS through the firewall.
-    - See [this article](https://github.com/StreamlabsSupport/Streamlabs-OBS/wiki/Open-Windows-Firewall).
+3. Open Streamlabs OBS `Settings > Remote Control` and click to show the QR code.
 
-4. Open Streamlabs OBS `Settings > Remote Control` and click to show the QR code.
+4. Start the application on your phone and go to `Remote Control`.
 
-5. Start the application on your phone and go to `Remote Control`.
-
-6. Scan the QR code with the scanner.
+5. Scan the QR code with the scanner.
 
 ### Camera Freezes
 
 If your camera is freezing when you try to scan the QR code try enabling `Use pre-L Camera API` found under `Settings -> Broadcast` and try scanning the QR code again. If this still did not resolve the issue, try the connection method for a broken camera.
+
+## Unable to connect Streamlabs Mobile App
+
+1. In Streamlabs OBS go to ⚙️Settings > Remote Control and click `SHOW` on the blurred QR-code and then click `Show Details` below the QR-code and `Generate New` to generate a new API key. After doing so reboot your computer and try connecting the Streamlabs Remote again.
+
+2. Allow Streamlabs OBS through the firewall.
+    - See [this article](https://github.com/StreamlabsSupport/Streamlabs-OBS/wiki/Open-Windows-Firewall).
 
 ## Connect RC with No or Broken Camera
 
