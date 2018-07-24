@@ -12,11 +12,14 @@ To use Streamlabs OBS Remote you need to have a phone capable of running the lat
 2. Connect your mobile device to the **same** local network Streamlabs OBS is on.
     - Not on a guest-wifi or 'isolated AP'-wifi
 
-3. Open Streamlabs OBS `Settings > Remote Control` and click to show the QR code.
+3. Allow Streamlabs OBS through the firewall.
+    - See [this article](https://github.com/StreamlabsSupport/Streamlabs-OBS/wiki/Open-Windows-Firewall). 
 
-4. Start the application on your phone and go to `Remote Control`.
+4. Open Streamlabs OBS ⚙️`Settings > Remote Control` and click `SHOW` on the QR-code.
 
-5. Scan the QR code with the scanner.
+5. Start the application on your phone and go to `Remote Control`.
+
+6. Scan the QR code with the scanner.
 
 ### Camera Freezes
 
@@ -24,10 +27,7 @@ If your camera is freezing when you try to scan the QR code try enabling `Use pr
 
 ## Unable to connect Streamlabs Mobile App
 
-1. In Streamlabs OBS go to ⚙️Settings > Remote Control and click `SHOW` on the blurred QR-code and then click `Show Details` below the QR-code and `Generate New` to generate a new API key. After doing so reboot your computer and try connecting the Streamlabs Remote again.
-
-2. Allow Streamlabs OBS through the firewall.
-    - See [this article](https://github.com/StreamlabsSupport/Streamlabs-OBS/wiki/Open-Windows-Firewall).
+If you are still unable to connect to Streamlabs OBS, and you are sure you have *opened the firewall* and are on *the same local network*, go to ⚙️Settings > Remote Control and click `SHOW` on the blurred QR-code and then click `Show Details` below the QR-code and `Generate New` to generate a new API key. After doing so reboot your computer and try connecting the Streamlabs Remote again by scanning the QR-code.
 
 ## Connect RC with No or Broken Camera
 
@@ -42,7 +42,7 @@ If you have a mobile device with a broken or no camera and would like to use it 
     - Windows 10 has a built-in `Snipping Tool` to snip a region and save.
     - Other third-party apps around can do the same.
 
-3. Decode the saved QR code with a decoder like [this website](https://zxing.org/w/decode.jspx).
+3. Decode the saved QR-code with a decoder like [this website](https://zxing.org/w/decode.jspx).
 
 4. Copy the raw or parsed text and email the link to yourself.
 
@@ -50,7 +50,7 @@ If you have a mobile device with a broken or no camera and would like to use it 
 
 ## Connect RC Over Internet
 
-It is possible to connect the RC via internet but some advanced network knowledge might be required. Also, do keep in mind that if your home internet is on a dynamic IP address from your ISP that this IP can change and that you need to adjust this accordingly if changed. You can also use something like [noip.com](https://www.noip.com/).
+It is possible to connect the RC via the internet but some advanced network knowledge might be required. Also, do keep in mind that if your home internet is on a dynamic IP address from your ISP that this IP can change and that you need to adjust this accordingly if changed. You can also use something like [noip.com](https://www.noip.com/).
 
 1. Make sure that RC is connected via Local Network first.
 
