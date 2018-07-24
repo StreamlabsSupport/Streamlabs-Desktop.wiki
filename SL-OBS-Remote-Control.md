@@ -27,7 +27,7 @@ If your camera is freezing when you try to scan the QR code try enabling `Use pr
 
 ## Unable to connect Streamlabs Mobile App
 
-If you are still unable to connect to Streamlabs OBS, and you are sure you have **opened the firewall** and are on the **same local network**, go to ⚙️Settings > Remote Control and click `SHOW` on the blurred QR-code and then click `Show Details` below the QR-code and `Generate New` to generate a new API key. After doing so reboot your computer and try connecting the Streamlabs Remote again by scanning the QR-code.
+If you are still unable to connect to Streamlabs OBS, and you are sure you have **opened the firewall** and are on the **same local network**, go to ⚙️`Settings > Remote Control` and click `SHOW` on the blurred QR-code and then click `Show Details` below the QR-code and `Generate New` to generate a new API key. After doing so reboot your computer and try connecting the Streamlabs Remote again by scanning the QR-code.
 
 ## Connect RC with No or Broken Camera
 
