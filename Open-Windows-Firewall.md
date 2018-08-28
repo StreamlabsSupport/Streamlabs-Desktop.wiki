@@ -21,7 +21,7 @@ If for some reason Windows did not ask for you to open the firewall on the first
     - **Windows 10**; Press WinKey and search for `control panel`.
 
 2. Click on `Windows Defender Firewall`.
-    - If your view is set to Category, click `System and Security first`.
+    - If your view is set to Category, click `System and Security` first.
 
 ![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/firewall_settings_w10_1.png)
 
