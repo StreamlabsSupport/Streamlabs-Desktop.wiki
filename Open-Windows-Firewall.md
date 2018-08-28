@@ -1,3 +1,18 @@
+# Set Computer to use Private Network Profile
+
+If you are connected to a local home network then you want to make sure your computer network profile is configured correctly by using 'Private' network as the profile. This also allows communication between different devices on the same network that is required by certain applications to work properly, like Streamlabs OBS Remote Control or sending and receiving NDI.
+
+1. Open the Windows 10 settings.
+2. Click on `Network & Internet`.
+3. Click on `Change connection properties`.
+4. Select `Private` under Network profile.
+5. Restart your computer.
+
+![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/network_profile_settings_w10.png)
+
+
+# Manually Open Firewall for Applications
+
 You might want properly setup your Windows Firewall to allow the used streaming software to allow widgets and/or Streamlabs Remote (Streamlabs OBS only) to access the internet. Doing the following steps is going to allow Streamlabs OBS on both the 'private' and 'public' network, as depending what you selected the very first time your computer connected to the internet, could be the cause of the issue.
 
 > Close the Software you want to open the firewall first and relaunch after applying changes.
