@@ -39,6 +39,8 @@ If for some reason Windows did not ask for you to open the firewall on the first
 
 ![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/firewall_settings_w10_3.png)
 
+---
+
 If the used streaming software does not appear in the list then you'll have the manually add the application to the Allowed apps and features list by following the next extra steps.
 
 1. Click on `Allow another app...`
@@ -51,5 +53,7 @@ If the used streaming software does not appear in the list then you'll have the 
     - **NewTek NDI Scan Converter**; "C:\Program Files\NewTek\NewTek NDI 3.6 Tools\Scan Converter\Application.Network.ScanConverter2.x64.exe".
 
 3. Select the application and click `Add`.
+
+![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/firewall_settings_w10_4.png)
 
 4. Redo Step 4 and 5 of the steps listed above.
