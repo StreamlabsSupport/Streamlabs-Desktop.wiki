@@ -27,12 +27,16 @@ If for some reason Windows did not ask for you to open the firewall on the first
 
 3. Click on `Allow an app or feature through the Windows Defender Firewall`.
 
+![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/firewall_settings_w10_2.png)
+
 4. Search the used Streaming software in the list of allowed apps and features.
     - **Streamlabs OBS**; Streamlabs OBS.
     - **OBS Studio**; obs64 or obs32.
 
 5. Check both the `Private` and `Public` checkbox and press OK.
     - If you are unable to, click on `Change Settings first`.
+
+![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/firewall_settings_w10_3.png)
 
 If the used streaming software does not appear in the list then you'll have the manually add the application to the Allowed apps and features list by following the next extra steps.
 
