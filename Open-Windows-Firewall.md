@@ -29,9 +29,10 @@ If for some reason Windows did not ask for you to open the firewall on the first
 
 ![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/firewall_settings_w10_2.png)
 
-4. Search the used Streaming software in the list of allowed apps and features.
+4. Search the used software in the list of allowed apps and features.
     - **Streamlabs OBS**; Streamlabs OBS.
     - **OBS Studio**; obs64 or obs32.
+    - **NetTek NDI Scan Converter**; NDI_ScanConverter
 
 5. Check both the `Private` and `Public` checkbox and press OK.
     - If you are unable to, click on `Change Settings first`.
@@ -47,6 +48,7 @@ If the used streaming software does not appear in the list then you'll have the 
     - **Streamlabs OBS**; "C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe".
     - **OBS Studio 64bit**; "C:\Program Files (x86)\obs-studio\bin\64bit\obs64.exe".
     - **OBS Studio 32bit**; "C:\Program Files (x86)\obs-studio\bin\32bit\obs32.exe".
+    - **NewTek NDI Scan Converter**; "C:\Program Files\NewTek\NewTek NDI 3.6 Tools\Scan Converter\Application.Network.ScanConverter2.x64.exe".
 
 3. Select the application and click `Add`.
 
