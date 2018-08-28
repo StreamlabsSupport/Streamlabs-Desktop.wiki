@@ -1,4 +1,4 @@
-# Set Computer to use Private Network Profile
+# Use Private Network Profile
 
 If you are connected to a local home network then you want to make sure your computer network profile is configured correctly by using 'Private' network as the profile. This also allows communication between different devices on the same network that is required by certain applications to work properly, like Streamlabs OBS Remote Control or sending and receiving NDI.
 
@@ -10,10 +10,9 @@ If you are connected to a local home network then you want to make sure your com
 
 ![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/network_profile_settings_w10.png)
 
-
 # Manually Open Firewall for Applications
 
-You might want properly setup your Windows Firewall to allow the used streaming software to allow widgets and/or Streamlabs Remote (Streamlabs OBS only) to access the internet. Doing the following steps is going to allow Streamlabs OBS on both the 'private' and 'public' network, as depending what you selected the very first time your computer connected to the internet, could be the cause of the issue.
+If for some reason Windows did not ask for you to open the firewall on the first initial run or you are on a public network and cannot change it due to the network you are connected with you might need to manually open the firewall. Opening the firewall for the applications this could resolve issues like unable to connect Remote Control or Alerts not being shown in the streaming software. Doing the following steps is going to allow Streamlabs OBS on both the 'private' and 'public' network profiles.
 
 > Close the Software you want to open the firewall first and relaunch after applying changes.
 
@@ -23,6 +22,8 @@ You might want properly setup your Windows Firewall to allow the used streaming 
 
 2. Click on `Windows Defender Firewall`.
     - If your view is set to Category, click `System and Security first`.
+
+![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/firewall_settings_w10_1.png)
 
 3. Click on `Allow an app or feature through the Windows Defender Firewall`.
 
