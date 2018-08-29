@@ -10,7 +10,10 @@ To use Streamlabs OBS Remote you need to have a phone capable of running the lat
 1. Have **Streamlabs: Livestreaming** app on your phone up-to-date.
 
 2. Connect your mobile device to the **same** local network Streamlabs OBS is on.
-    - Not on a guest-wifi or 'isolated AP'-wifi
+    - Make sure that 'AP Isolation' or 'Access Point Isolation' is not enabled.
+    - If using a guest wifi point, allow devices to access the local network.
+
+![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/wifi_settings_example.png)
 
 3. Allow Streamlabs OBS through the firewall.
     - See [this article](https://github.com/StreamlabsSupport/Streamlabs-OBS/wiki/Open-Windows-Firewall). 
