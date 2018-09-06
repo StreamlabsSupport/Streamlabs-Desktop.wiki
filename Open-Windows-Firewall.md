@@ -47,7 +47,7 @@ If the used streaming software does not appear in the list then you'll have the 
     - If it is grayed out, click on `Change Settings first`.
 
 2. Click on `Browse...` and navigate to the streaming software.
-    - **Streamlabs OBS**; "C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe".
+    - **Streamlabs OBS**; "C:\Program Files\Streamlabs OBS\obs64.exe".
     - **OBS Studio 64bit**; "C:\Program Files (x86)\obs-studio\bin\64bit\obs64.exe".
     - **OBS Studio 32bit**; "C:\Program Files (x86)\obs-studio\bin\32bit\obs32.exe".
     - **NewTek NDI Scan Converter**; "C:\Program Files\NewTek\NewTek NDI 3.6 Tools\Scan Converter\Application.Network.ScanConverter2.x64.exe".
