@@ -30,7 +30,9 @@ If for some reason Windows did not ask for you to open the firewall on the first
 ![Network Profile W10](https://github.com/StreamlabsSupport/Streamlabs-OBS/blob/master/images/firewall_settings_w10_2.png)
 
 4. Search the used software in the list of allowed apps and features.
-    - **Streamlabs OBS**; Streamlabs OBS.
+    - **Streamlabs OBS**;
+        - `Streamlabs OBS` (path; `C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe`
+        - `obs64` (path; `...node_modules\obs-studio-node\obs64.exe`)
     - **OBS Studio**; obs64 or obs32.
     - **NetTek NDI Scan Converter**; NDI_ScanConverter
 
