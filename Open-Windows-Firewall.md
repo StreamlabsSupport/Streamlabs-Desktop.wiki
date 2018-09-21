@@ -31,10 +31,10 @@ If for some reason Windows did not ask for you to open the firewall on the first
 
 4. Search the used software in the list of allowed apps and features.
     - **Streamlabs OBS**;
-        - `Streamlabs OBS` (path; `C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe`
+        - `Streamlabs OBS` (path; `C:\Program Files\Streamlabs OBS\Streamlabs OBS.exe`)
         - `obs64` (path; `...node_modules\obs-studio-node\obs64.exe`)
-    - **OBS Studio**; obs64 or obs32.
-    - **NetTek NDI Scan Converter**; NDI_ScanConverter
+    - **OBS Studio**; `obs64` or `obs32`.
+    - **NetTek NDI Scan Converter**; `NDI_ScanConverter`
 
 5. Check both the `Private` and `Public` checkbox and press OK.
     - If you are unable to, click on `Change Settings first`.
