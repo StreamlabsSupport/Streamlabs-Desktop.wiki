@@ -1,3 +1,5 @@
+> Note: If a game is not on the list, generic optimization settings for gameplay footage will be applied!
+
 * ABZÛ
 * ARK: Survival Evolved
 * BeamNG.drive
