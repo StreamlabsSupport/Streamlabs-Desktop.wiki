@@ -1,4 +1,4 @@
-> Note: If a game is not on the list, generic optimization settings for gameplay footage will be applied!
+> Note: If a game is not on the list, generic optimization settings for gameplay footage will be applied so you always get better results and can make use of the game-aware optimization setting!
 
 * ABZÛ
 * ARK: Survival Evolved
